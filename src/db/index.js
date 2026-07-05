@@ -1,7 +1,7 @@
 import mongoose from 'mongoose';
 import {DB_NAME} from "../constants.js";
 
-const conncectToDB = async () => {
+const connectToDB = async () => {
   try {
     const connection = await mongoose.connect(`${process.env.MONGODB_URI}`, {dbName: DB_NAME,});
 
@@ -13,4 +13,4 @@ const conncectToDB = async () => {
   };
 }
 
-export default conncectToDB;
+export default connectToDB;
