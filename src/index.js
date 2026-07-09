@@ -1,9 +1,7 @@
+import "dotenv/config";
 import connectoDB from './db/index.js';
-import dotenv from "dotenv";
 import {app} from './app.js';
-dotenv.config({
-    path: './.env'
-});
+
 
 connectoDB().then(() => {
   app.listen(process.env.PORT || 3000, () => {
